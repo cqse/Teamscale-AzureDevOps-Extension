@@ -6,6 +6,8 @@ We use [semantic versioning](http://semver.org/):
 
 # Next Release
 - [fix] organization settings: the option to hide the hint in work items without enabled badges was always shown as disabled
+- [fix] updated third party dependencies to recent versions
+- [fix] upload task: updated `teamscale-upload`
 
 # 1.5.10
 - [fix] work item integration: the hint for work items without enabled badges did not explain the badges or how to hide the section, and the organization option for this hint had an unclear label

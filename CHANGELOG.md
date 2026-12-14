@@ -4,7 +4,7 @@ We use [semantic versioning](http://semver.org/):
 - MINOR version when you add functionality in a backwards-compatible manner, and
 - PATCH version when you make backwards compatible bug fixes.
 
-# Next Release
+# 1.5.11
 - [fix] organization settings: the option to hide the hint in work items without enabled badges was always shown as disabled
 - [fix] updated third party dependencies to recent versions
 - [fix] upload task: updated `teamscale-upload`

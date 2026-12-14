@@ -63,5 +63,9 @@ This will make the built package publicly available on the Marketplace.
 
 We distribute both [teamscale-upload](https://github.com/cqse/teamscale-upload) and CodeCoverage.exe with this extension to make it work "out of the box" without additional dependencies.
 
-Use [fetch_dependencies.sh](./reportUploadTask/fetch_dependencies.sh) to update the CodeCoverage.exe in the repo.
+They are not committed to the repository. [fetch_dependencies.sh](./reportUploadTask/fetch_dependencies.sh) downloads them, and `npm run restore` (and therefore `build`, `package` and `test`) runs it.
+
+To update teamscale-upload, change `TEAMSCALE_UPLOAD_VERSION` in the script, together with the SHA-256 checksums of the Linux and Windows zips listed on the [release page](https://github.com/cqse/teamscale-upload/releases).
+To update CodeCoverage.exe, change `CODE_COVERAGE_VERSION` in the script, together with `CODE_COVERAGE_SHA512`, the package's base64 SHA-512 hash. The nuget.org package page doesn't show this hash. It's the `packageHash` in the package's catalog entry in NuGet's API: open `https://api.nuget.org/v3/registration5-semver1/microsoft.codecoverage/<version>.json` and follow its `catalogEntry` link.
+The script fails if a download doesn't match its checksum.
 
